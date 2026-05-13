@@ -1,3 +1,5 @@
+// Real-time card validation improvements
+
 'use client';
 import { useState, useCallback } from 'react';
 import { CardType, Currency, FormErrors } from '@/types';
