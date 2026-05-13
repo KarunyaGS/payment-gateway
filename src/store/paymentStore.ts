@@ -1,3 +1,5 @@
+// Zustand localStorage persistence added
+
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { PaymentStatus, Transaction } from '@/types';
