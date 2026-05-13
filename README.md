@@ -1,3 +1,5 @@
+<!-- Initial Next.js and Tailwind setup completed -->
+
 # Payment Gateway UI
 
 A fully functional, production-ready payment gateway frontend built with **Next.js 16** (App Router), **TypeScript**, **React 19**, and **Zustand**. This project demonstrates clean component architecture, real-time form validation, comprehensive error handling, and a complete payment lifecycle with retry logic.
