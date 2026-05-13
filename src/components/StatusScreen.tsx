@@ -1,3 +1,5 @@
+// Payment status handling screen
+
 'use client';
 import { useEffect, useRef } from 'react';
 import { PaymentStatus } from '@/types';
