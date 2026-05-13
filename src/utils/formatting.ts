@@ -1,3 +1,5 @@
+// Card formatting utility helper
+
 import { CardType } from '@/types';
 
 export function formatCardNumber(value: string, cardType: CardType): string {
