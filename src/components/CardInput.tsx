@@ -9,7 +9,7 @@ import {
 } from '@/utils/validation';
 import CardPreview from './CardPreview';
 
-interface SubmitData {
+interface SubmitData{
   cardHolder: string;
   cardNumber: string;
   expiry: string;
@@ -218,7 +218,6 @@ export default function CardInput({ onSubmit, isProcessing, attemptCount, maxRet
             Attempt {attemptCount} of {maxRetries}
           </p>
         )}
-
         <button
           type="submit"
           disabled={!isValid || isProcessing}
